@@ -66,3 +66,7 @@ vcpkg_installed/
 # test output & cache
 Testing/
 .cache/
+/baffanes_vs/x64
+/baffanes_vs/Debug
+/baffanes_vs/packages
+/baffanes_vs/.vs
